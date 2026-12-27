@@ -1,0 +1,9 @@
+{
+ "protocol_version": "v1",
+ "protocol_sha256": "bc44f462a6e5317a5ebe6e43b3da5364e68e02c5c07d24bc3e8fe5b67808924f",
+ "started": "2026-12-27T16:45:38+00:00",
+ "device": "cuda",
+ "torch": "2.14.1+cu130",
+ "predictions_finished": "2026-12-27T18:00:46+00:00",
+ "analysis_finished": "2026-12-27T18:36:39+00:00"
+}
